@@ -18,7 +18,7 @@ libc = "0.2.62"
 # `windows-sys` releases incompatible version updates frequently, but the APIs
 # we actually use have been stable for a long time. Tell Cargo that we're
 # compatible with old versions, to makes things easier on callers.
-windows-sys = { version = ">=0.28, <=0.61", features = ["Win32_Foundation", "Win32_System_Pipes", "Win32_Security"] }
+windows-sys = { version = ">=0.28, <0.102", features = ["Win32_Foundation", "Win32_System_Pipes", "Win32_Security"] }
 
 [features]
 # Integration with IO safety types like OwnedFd is now always enabled, and this
